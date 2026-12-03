@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="ezuserformtoken">
+    <metadata>
+        <name>ezuserformtoken</name>
+        <version>0.0.0.1</version>
+        <status>deprecated</status>
+        <copyright>Copyright (C) OpencontentCoop; Copyright (C) 2026 7x</copyright>
+        <license>see the LICENSE file</license>
+        <info_url>https://github.com/se7enxweb/ezuserformtoken</info_url>
+    </metadata>
+</extension>

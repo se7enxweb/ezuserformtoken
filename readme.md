@@ -17,3 +17,5 @@ It is possible to configure modules to be protected and the cookie parameter in 
 
 See also:
 [How to protect against login CSRF? in stackexchange](https://security.stackexchange.com/questions/59411/how-to-protect-against-login-csrf)
+
+**Official status:** Officially Deprecated for Exponential 6.
